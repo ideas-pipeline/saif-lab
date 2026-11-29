@@ -434,8 +434,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -17.87,
    "status": "open",
-   "tasiRet": -8.26,
-   "excessNet": -5.79
+   "tasiRet": -7.47,
+   "excessNet": -5.98
   },
   {
    "symbol": "2050",
@@ -495,8 +495,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -19.74,
    "status": "open",
-   "tasiRet": -8.26,
-   "excessNet": -12.53
+   "tasiRet": -7.47,
+   "excessNet": -13.26
   },
   {
    "symbol": "3080",
@@ -521,8 +521,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -14.32,
    "status": "open",
-   "tasiRet": -8.26,
-   "excessNet": 0.33
+   "tasiRet": -7.47,
+   "excessNet": -0.53
   },
   {
    "symbol": "6010",
@@ -576,8 +576,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -18.51,
    "status": "open",
-   "tasiRet": -8.26,
-   "excessNet": -6.87
+   "tasiRet": -7.47,
+   "excessNet": -7.42
   },
   {
    "symbol": "3010",
@@ -600,10 +600,10 @@
    "peAtEntry": 10.41,
    "peSectorMedianAtEntry": 16.58,
    "tasiAtEntry": 10817.01,
-   "maePct": -22.82,
+   "maePct": -23.4,
    "status": "open",
-   "tasiRet": -8.26,
-   "excessNet": -15.56
+   "tasiRet": -7.47,
+   "excessNet": -17.01
   },
   {
    "symbol": "3005",
@@ -628,8 +628,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -30.81,
    "status": "open",
-   "tasiRet": -8.26,
-   "excessNet": -22.97
+   "tasiRet": -7.47,
+   "excessNet": -24.1
   },
   {
    "symbol": "3030",
@@ -654,8 +654,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -15.65,
    "status": "open",
-   "tasiRet": -8.26,
-   "excessNet": -8.44
+   "tasiRet": -7.47,
+   "excessNet": -8.66
   },
   {
    "symbol": "4323",
@@ -1141,8 +1141,8 @@
    "tasiAtEntry": 10823.6,
    "maePct": -14.56,
    "status": "open",
-   "tasiRet": -8.31,
-   "excessNet": 6.83
+   "tasiRet": -7.52,
+   "excessNet": 8.97
   },
   {
    "symbol": "4260",
@@ -1827,10 +1827,10 @@
    "peAtEntry": 6.73,
    "peSectorMedianAtEntry": 19.64,
    "tasiAtEntry": 11032.91,
-   "maePct": -39.64,
+   "maePct": -40.45,
    "status": "open",
-   "tasiRet": -10.05,
-   "excessNet": -30.38
+   "tasiRet": -9.28,
+   "excessNet": -32.0
   },
   {
    "symbol": "3040",
@@ -1969,8 +1969,8 @@
    "tasiAtEntry": 11007.27,
    "maePct": -18.39,
    "status": "open",
-   "tasiRet": -9.84,
-   "excessNet": -2.3
+   "tasiRet": -9.07,
+   "excessNet": -1.39
   },
   {
    "symbol": "6014",
@@ -2225,8 +2225,8 @@
    "tasiAtEntry": 9952.06,
    "maePct": -23.97,
    "status": "open",
-   "tasiRet": -0.29,
-   "excessNet": -24.03
+   "tasiRet": 0.57,
+   "excessNet": -24.41
   },
   {
    "symbol": "1060",
@@ -2749,8 +2749,8 @@
    "tasiAtEntry": 10258.22,
    "maePct": -9.74,
    "status": "open",
-   "tasiRet": -3.26,
-   "excessNet": -2.69
+   "tasiRet": -2.43,
+   "excessNet": -6.99
   },
   {
    "symbol": "6015",
@@ -2870,7 +2870,9 @@
    "peSectorMedianAtEntry": 39.13,
    "tasiAtEntry": 9923.65,
    "maePct": 0.0,
-   "status": "open"
+   "status": "open",
+   "tasiRet": 0.86,
+   "excessNet": -0.22
   },
   {
    "symbol": "4004",
@@ -2898,7 +2900,9 @@
    "peSectorMedianAtEntry": 16.18,
    "tasiAtEntry": 9923.65,
    "maePct": 0.0,
-   "status": "open"
+   "status": "open",
+   "tasiRet": 0.86,
+   "excessNet": -0.19
   },
   {
    "symbol": "2150",
@@ -2925,8 +2929,32 @@
    "peAtEntry": 9.3,
    "peSectorMedianAtEntry": 16.59,
    "tasiAtEntry": 9923.65,
-   "maePct": 0.0,
-   "status": "open"
+   "maePct": -0.62,
+   "status": "open",
+   "tasiRet": 0.86,
+   "excessNet": -1.51
+  },
+  {
+   "symbol": "4142",
+   "name": "كابلات الرياض",
+   "sector": "Industrials",
+   "type": "buy",
+   "entryPrice": 102.6,
+   "entryDate": "2026-11-29",
+   "track": "auto",
+   "category": "buy",
+   "engineClass": "buy",
+   "scoreAtEntry": 66,
+   "timingAtEntry": "ممتاز",
+   "regimeAtEntry": "هابط",
+   "aboveSmaAtEntry": true,
+   "scoreScaleAtEntry": "criteria-v3",
+   "priceBasisAtEntry": "capadj-v1",
+   "trendBasisAtEntry": "tr-local-v1",
+   "viaReversalAtEntry": false,
+   "volTrendAtEntry": 1.04,
+   "status": "open",
+   "maePct": 0.0
   }
  ]
 }
