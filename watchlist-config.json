@@ -3088,7 +3088,9 @@
    "peSectorMedianAtEntry": 13.27,
    "tasiAtEntry": 10156.42,
    "maePct": 0.0,
-   "status": "open"
+   "status": "open",
+   "tasiRet": 0.0,
+   "excessNet": 0.0
   }
  ]
 }

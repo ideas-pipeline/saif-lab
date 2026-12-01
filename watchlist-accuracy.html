@@ -462,7 +462,7 @@
    ══════════════════════════════════════════════════════ */
 const CONFIG = {
   entryDate:   "2025-03-13",
-  updatedAt:   "2026-12-01T16:25:56+03:00",  // ختم توليد الصفحة الآلي (خط المختبر)
+  updatedAt:   "2026-12-01T17:41:46+03:00",  // ختم توليد الصفحة الآلي (خط المختبر)
 };
 
 /*
@@ -2879,8 +2879,8 @@ const WATCHLIST = [
     name:          "الزجاج الوطنية",
     sector:        "Consumer Discretionary",
     type:          "buy",          // "buy" | "sell"
-    entryPrice:    36.28,      // sahmk-close | يدوي أصلي: 36.28
-    entrySource:   "sahmk-close",         // manual-fallback → شارة ⚠️ على الصفحة (عرضها شأن الواجهة)
+    entryPrice:    36.28,      // cache | يدوي أصلي: 36.28
+    entrySource:   "cache",         // manual-fallback → شارة ⚠️ على الصفحة (عرضها شأن الواجهة)
     divsSince:     0.0,
     tasiRet:       0.34,
     periodDays:    1,
@@ -2896,8 +2896,8 @@ const WATCHLIST = [
     name:          "أسمنت الرياض",
     sector:        "Materials",
     type:          "buy",          // "buy" | "sell"
-    entryPrice:    17.89,      // sahmk-close | يدوي أصلي: 17.89
-    entrySource:   "sahmk-close",         // manual-fallback → شارة ⚠️ على الصفحة (عرضها شأن الواجهة)
+    entryPrice:    17.89,      // cache | يدوي أصلي: 17.89
+    entrySource:   "cache",         // manual-fallback → شارة ⚠️ على الصفحة (عرضها شأن الواجهة)
     divsSince:     0.0,
     tasiRet:       0.34,
     periodDays:    1,
@@ -2968,6 +2968,7 @@ const WATCHLIST = [
     peSectorMedianAtEntry: 13.27,
     priceVsSmaPct: -43.85,
     qualityAtEntry: 23,
+    excessNet: 0.0,
     currentPrice:  26.7,           // ✅ confirmed 2026-12-01
   },
 ];
