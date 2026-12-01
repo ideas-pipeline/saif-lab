@@ -434,8 +434,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -17.87,
    "status": "open",
-   "tasiRet": -6.43,
-   "excessNet": -5.6
+   "tasiRet": -6.11,
+   "excessNet": -6.33
   },
   {
    "symbol": "2050",
@@ -495,8 +495,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -19.74,
    "status": "open",
-   "tasiRet": -6.43,
-   "excessNet": -12.05
+   "tasiRet": -6.11,
+   "excessNet": -11.33
   },
   {
    "symbol": "3080",
@@ -521,8 +521,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -14.32,
    "status": "open",
-   "tasiRet": -6.43,
-   "excessNet": -0.78
+   "tasiRet": -6.11,
+   "excessNet": -0.52
   },
   {
    "symbol": "6010",
@@ -576,8 +576,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -18.51,
    "status": "open",
-   "tasiRet": -6.43,
-   "excessNet": -8.47
+   "tasiRet": -6.11,
+   "excessNet": -7.97
   },
   {
    "symbol": "3010",
@@ -602,8 +602,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -23.94,
    "status": "open",
-   "tasiRet": -6.43,
-   "excessNet": -18.6
+   "tasiRet": -6.11,
+   "excessNet": -16.81
   },
   {
    "symbol": "3005",
@@ -628,8 +628,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -31.04,
    "status": "open",
-   "tasiRet": -6.43,
-   "excessNet": -25.7
+   "tasiRet": -6.11,
+   "excessNet": -25.48
   },
   {
    "symbol": "3030",
@@ -654,8 +654,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -15.65,
    "status": "open",
-   "tasiRet": -6.43,
-   "excessNet": -8.09
+   "tasiRet": -6.11,
+   "excessNet": -8.17
   },
   {
    "symbol": "4323",
@@ -1141,8 +1141,8 @@
    "tasiAtEntry": 10823.6,
    "maePct": -14.56,
    "status": "open",
-   "tasiRet": -6.48,
-   "excessNet": 10.16
+   "tasiRet": -6.16,
+   "excessNet": 12.55
   },
   {
    "symbol": "4260",
@@ -1829,8 +1829,8 @@
    "tasiAtEntry": 11032.91,
    "maePct": -40.45,
    "status": "open",
-   "tasiRet": -8.26,
-   "excessNet": -30.26
+   "tasiRet": -7.94,
+   "excessNet": -30.04
   },
   {
    "symbol": "3040",
@@ -1969,8 +1969,8 @@
    "tasiAtEntry": 11007.27,
    "maePct": -18.39,
    "status": "open",
-   "tasiRet": -8.04,
-   "excessNet": -1.96
+   "tasiRet": -7.73,
+   "excessNet": 1.21
   },
   {
    "symbol": "6014",
@@ -2225,8 +2225,8 @@
    "tasiAtEntry": 9952.06,
    "maePct": -23.97,
    "status": "open",
-   "tasiRet": 1.71,
-   "excessNet": -21.55
+   "tasiRet": 2.05,
+   "excessNet": -22.01
   },
   {
    "symbol": "1060",
@@ -2749,8 +2749,8 @@
    "tasiAtEntry": 10258.22,
    "maePct": -9.74,
    "status": "open",
-   "tasiRet": -1.33,
-   "excessNet": -6.87
+   "tasiRet": -0.99,
+   "excessNet": -6.37
   },
   {
    "symbol": "6015",
@@ -2870,9 +2870,12 @@
    "peSectorMedianAtEntry": 39.13,
    "tasiAtEntry": 9923.65,
    "maePct": 0.0,
-   "status": "open",
-   "tasiRet": 2.0,
-   "excessNet": -1.19
+   "status": "closed",
+   "tasiRet": 2.35,
+   "excessNet": 1.56,
+   "closeDate": "2026-12-01",
+   "closePrice": 61.75,
+   "closeReason": "cheapness_exited"
   },
   {
    "symbol": "4004",
@@ -2901,8 +2904,8 @@
    "tasiAtEntry": 9923.65,
    "maePct": 0.0,
    "status": "open",
-   "tasiRet": 2.0,
-   "excessNet": 0.17
+   "tasiRet": 2.35,
+   "excessNet": 1.48
   },
   {
    "symbol": "2150",
@@ -2981,7 +2984,8 @@
    "viaReversalAtEntry": true,
    "volTrendAtEntry": 0.76,
    "status": "open",
-   "maePct": 0.0
+   "maePct": 0.0,
+   "twinNote": "تخرّج لمطبق بتاريخه"
   },
   {
    "symbol": "3092",
@@ -3008,6 +3012,81 @@
    "peAtEntry": 10.98,
    "peSectorMedianAtEntry": 17.18,
    "tasiAtEntry": 10121.91,
+   "maePct": 0.0,
+   "status": "open",
+   "tasiRet": 0.34,
+   "excessNet": 1.55
+  },
+  {
+   "symbol": "2150",
+   "name": "الزجاج الوطنية",
+   "sector": "Consumer Discretionary",
+   "type": "buy",
+   "entryPrice": 36.4,
+   "entryDate": "2026-12-01",
+   "track": "auto",
+   "category": "buy",
+   "engineClass": "buy",
+   "scoreAtEntry": 66,
+   "timingAtEntry": "ممتاز",
+   "regimeAtEntry": "هابط",
+   "aboveSmaAtEntry": false,
+   "scoreScaleAtEntry": "criteria-v3",
+   "priceBasisAtEntry": "capadj-v1",
+   "trendBasisAtEntry": "tr-local-v1",
+   "viaReversalAtEntry": true,
+   "volTrendAtEntry": 0.71,
+   "status": "open",
+   "maePct": 0.0
+  },
+  {
+   "symbol": "8010",
+   "name": "التعاونية للتأمين",
+   "sector": "Financials",
+   "type": "buy",
+   "entryPrice": 94.45,
+   "entryDate": "2026-12-01",
+   "track": "auto",
+   "category": "buy_wait",
+   "engineClass": "conditional_buy",
+   "scoreAtEntry": 67,
+   "timingAtEntry": "مقبول",
+   "regimeAtEntry": "هابط",
+   "aboveSmaAtEntry": true,
+   "scoreScaleAtEntry": "criteria-v3",
+   "priceBasisAtEntry": "capadj-v1",
+   "trendBasisAtEntry": "tr-local-v1",
+   "viaReversalAtEntry": false,
+   "volTrendAtEntry": 1.03,
+   "status": "open",
+   "twinNote": "سبقه مدخل مطبق مفتوح بتاريخه",
+   "maePct": 0.0
+  },
+  {
+   "symbol": "4260",
+   "name": "بدجت السعودية",
+   "sector": "Industrials",
+   "type": "buy",
+   "entryPrice": 26.7,
+   "entryDate": "2026-12-01",
+   "track": "auto",
+   "sampleType": "value-shadow",
+   "category": "value-shadow",
+   "engineClass": "filtered",
+   "scoreAtEntry": 0,
+   "qualityAtEntry": 23,
+   "timingAtEntry": "انتظر",
+   "regimeAtEntry": "هابط",
+   "scoreScaleAtEntry": "criteria-v3",
+   "priceBasisAtEntry": "capadj-v1",
+   "trendBasisAtEntry": "tr-local-v1",
+   "aboveSmaAtEntry": false,
+   "viaReversalAtEntry": false,
+   "volTrendAtEntry": 0.89,
+   "priceVsSmaPct": -43.85,
+   "peAtEntry": 9.4,
+   "peSectorMedianAtEntry": 13.27,
+   "tasiAtEntry": 10156.42,
    "maePct": 0.0,
    "status": "open"
   }
