@@ -434,8 +434,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -17.87,
    "status": "open",
-   "tasiRet": -5.8,
-   "excessNet": -5.31
+   "tasiRet": -5.52,
+   "excessNet": -4.11
   },
   {
    "symbol": "2050",
@@ -495,8 +495,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -19.74,
    "status": "open",
-   "tasiRet": -5.8,
-   "excessNet": -11.43
+   "tasiRet": -5.52,
+   "excessNet": -11.98
   },
   {
    "symbol": "3080",
@@ -581,8 +581,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -18.51,
    "status": "open",
-   "tasiRet": -5.8,
-   "excessNet": -8.6
+   "tasiRet": -5.52,
+   "excessNet": -8.89
   },
   {
    "symbol": "3010",
@@ -607,8 +607,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -23.94,
    "status": "open",
-   "tasiRet": -5.8,
-   "excessNet": -16.18
+   "tasiRet": -5.52,
+   "excessNet": -17.55
   },
   {
    "symbol": "3005",
@@ -631,10 +631,10 @@
    "peAtEntry": 11.82,
    "peSectorMedianAtEntry": 16.58,
    "tasiAtEntry": 10817.01,
-   "maePct": -31.04,
+   "maePct": -31.2,
    "status": "open",
-   "tasiRet": -5.8,
-   "excessNet": -25.6
+   "tasiRet": -5.52,
+   "excessNet": -26.83
   },
   {
    "symbol": "3030",
@@ -659,8 +659,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -15.65,
    "status": "open",
-   "tasiRet": -5.8,
-   "excessNet": -8.07
+   "tasiRet": -5.52,
+   "excessNet": -9.06
   },
   {
    "symbol": "4323",
@@ -1146,8 +1146,8 @@
    "tasiAtEntry": 10823.6,
    "maePct": -14.56,
    "status": "open",
-   "tasiRet": -5.85,
-   "excessNet": 11.15
+   "tasiRet": -5.58,
+   "excessNet": 9.9
   },
   {
    "symbol": "4260",
@@ -1834,8 +1834,8 @@
    "tasiAtEntry": 11032.91,
    "maePct": -40.45,
    "status": "open",
-   "tasiRet": -7.64,
-   "excessNet": -30.84
+   "tasiRet": -7.37,
+   "excessNet": -32.21
   },
   {
    "symbol": "3040",
@@ -1974,8 +1974,8 @@
    "tasiAtEntry": 11007.27,
    "maePct": -18.39,
    "status": "open",
-   "tasiRet": -7.42,
-   "excessNet": -0.07
+   "tasiRet": -7.15,
+   "excessNet": -0.41
   },
   {
    "symbol": "6014",
@@ -2230,8 +2230,8 @@
    "tasiAtEntry": 9952.06,
    "maePct": -23.97,
    "status": "open",
-   "tasiRet": 2.39,
-   "excessNet": -19.6
+   "tasiRet": 2.69,
+   "excessNet": -22.01
   },
   {
    "symbol": "1060",
@@ -2754,8 +2754,8 @@
    "tasiAtEntry": 10258.22,
    "maePct": -9.74,
    "status": "open",
-   "tasiRet": -0.66,
-   "excessNet": -4.28
+   "tasiRet": -0.37,
+   "excessNet": -5.29
   },
   {
    "symbol": "6015",
@@ -2909,8 +2909,8 @@
    "tasiAtEntry": 9923.65,
    "maePct": 0.0,
    "status": "open",
-   "tasiRet": 2.68,
-   "excessNet": 0.04
+   "tasiRet": 2.99,
+   "excessNet": -0.27
   },
   {
    "symbol": "2150",
@@ -3019,8 +3019,8 @@
    "tasiAtEntry": 10121.91,
    "maePct": 0.0,
    "status": "open",
-   "tasiRet": 0.67,
-   "excessNet": 2.29
+   "tasiRet": 0.97,
+   "excessNet": 0.59
   },
   {
    "symbol": "2150",
@@ -3094,8 +3094,8 @@
    "tasiAtEntry": 10156.42,
    "maePct": 0.0,
    "status": "open",
-   "tasiRet": 0.33,
-   "excessNet": 1.87
+   "tasiRet": 0.63,
+   "excessNet": -0.08
   },
   {
    "symbol": "4142",
@@ -3189,8 +3189,33 @@
    "peAtEntry": 10.22,
    "peSectorMedianAtEntry": 13.21,
    "tasiAtEntry": 10190.03,
-   "maePct": 0.0,
-   "status": "open"
+   "maePct": -0.29,
+   "status": "open",
+   "tasiRet": 0.29,
+   "excessNet": -0.59
+  },
+  {
+   "symbol": "3080",
+   "name": "أسمنت الشرقية",
+   "sector": "Materials",
+   "type": "buy",
+   "entryPrice": 24.46,
+   "entryDate": "2026-12-07",
+   "track": "auto",
+   "category": "buy_wait",
+   "engineClass": "conditional_buy",
+   "scoreAtEntry": 68,
+   "timingAtEntry": "مقبول",
+   "regimeAtEntry": "هابط",
+   "aboveSmaAtEntry": false,
+   "scoreScaleAtEntry": "criteria-v3",
+   "priceBasisAtEntry": "capadj-v1",
+   "trendBasisAtEntry": "tr-local-v1",
+   "viaReversalAtEntry": true,
+   "volTrendAtEntry": 0.66,
+   "status": "open",
+   "twinNote": "سبقه مدخل مطبق مفتوح بتاريخه",
+   "maePct": 0.0
   }
  ]
 }
