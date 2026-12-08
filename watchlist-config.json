@@ -434,8 +434,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -17.87,
    "status": "open",
-   "tasiRet": -5.52,
-   "excessNet": -4.11
+   "tasiRet": -5.87,
+   "excessNet": -4.57
   },
   {
    "symbol": "2050",
@@ -495,8 +495,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -19.74,
    "status": "open",
-   "tasiRet": -5.52,
-   "excessNet": -11.98
+   "tasiRet": -5.87,
+   "excessNet": -11.86
   },
   {
    "symbol": "3080",
@@ -581,8 +581,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -18.51,
    "status": "open",
-   "tasiRet": -5.52,
-   "excessNet": -8.89
+   "tasiRet": -5.87,
+   "excessNet": -8.28
   },
   {
    "symbol": "3010",
@@ -607,8 +607,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -23.94,
    "status": "open",
-   "tasiRet": -5.52,
-   "excessNet": -17.55
+   "tasiRet": -5.87,
+   "excessNet": -16.27
   },
   {
    "symbol": "3005",
@@ -633,8 +633,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -31.2,
    "status": "open",
-   "tasiRet": -5.52,
-   "excessNet": -26.83
+   "tasiRet": -5.87,
+   "excessNet": -26.41
   },
   {
    "symbol": "3030",
@@ -659,8 +659,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -15.65,
    "status": "open",
-   "tasiRet": -5.52,
-   "excessNet": -9.06
+   "tasiRet": -5.87,
+   "excessNet": -8.54
   },
   {
    "symbol": "4323",
@@ -1146,8 +1146,8 @@
    "tasiAtEntry": 10823.6,
    "maePct": -14.56,
    "status": "open",
-   "tasiRet": -5.58,
-   "excessNet": 9.9
+   "tasiRet": -5.92,
+   "excessNet": 10.16
   },
   {
    "symbol": "4260",
@@ -1834,8 +1834,8 @@
    "tasiAtEntry": 11032.91,
    "maePct": -40.45,
    "status": "open",
-   "tasiRet": -7.37,
-   "excessNet": -32.21
+   "tasiRet": -7.71,
+   "excessNet": -32.16
   },
   {
    "symbol": "3040",
@@ -1974,8 +1974,8 @@
    "tasiAtEntry": 11007.27,
    "maePct": -18.39,
    "status": "open",
-   "tasiRet": -7.15,
-   "excessNet": -0.41
+   "tasiRet": -7.49,
+   "excessNet": -0.21
   },
   {
    "symbol": "6014",
@@ -2230,8 +2230,8 @@
    "tasiAtEntry": 9952.06,
    "maePct": -23.97,
    "status": "open",
-   "tasiRet": 2.69,
-   "excessNet": -22.01
+   "tasiRet": 2.31,
+   "excessNet": -23.47
   },
   {
    "symbol": "1060",
@@ -2754,8 +2754,8 @@
    "tasiAtEntry": 10258.22,
    "maePct": -9.74,
    "status": "open",
-   "tasiRet": -0.37,
-   "excessNet": -5.29
+   "tasiRet": -0.74,
+   "excessNet": -4.35
   },
   {
    "symbol": "6015",
@@ -2909,8 +2909,8 @@
    "tasiAtEntry": 9923.65,
    "maePct": 0.0,
    "status": "open",
-   "tasiRet": 2.99,
-   "excessNet": -0.27
+   "tasiRet": 2.61,
+   "excessNet": -1.4
   },
   {
    "symbol": "2150",
@@ -2967,7 +2967,7 @@
    "viaReversalAtEntry": false,
    "volTrendAtEntry": 1.04,
    "status": "open",
-   "maePct": -0.58
+   "maePct": -0.68
   },
   {
    "symbol": "2150",
@@ -3019,8 +3019,8 @@
    "tasiAtEntry": 10121.91,
    "maePct": 0.0,
    "status": "open",
-   "tasiRet": 0.97,
-   "excessNet": 0.59
+   "tasiRet": 0.6,
+   "excessNet": 1.28
   },
   {
    "symbol": "2150",
@@ -3092,10 +3092,10 @@
    "peAtEntry": 9.4,
    "peSectorMedianAtEntry": 13.27,
    "tasiAtEntry": 10156.42,
-   "maePct": 0.0,
+   "maePct": -0.52,
    "status": "open",
-   "tasiRet": 0.63,
-   "excessNet": -0.08
+   "tasiRet": 0.26,
+   "excessNet": -0.85
   },
   {
    "symbol": "4142",
@@ -3118,7 +3118,7 @@
    "volTrendAtEntry": 1.21,
    "status": "open",
    "twinNote": "سبقه مدخل مطبق مفتوح بتاريخه",
-   "maePct": -0.49
+   "maePct": -0.59
   },
   {
    "symbol": "3080",
@@ -3189,10 +3189,10 @@
    "peAtEntry": 10.22,
    "peSectorMedianAtEntry": 13.21,
    "tasiAtEntry": 10190.03,
-   "maePct": -0.29,
+   "maePct": -1.62,
    "status": "open",
-   "tasiRet": 0.29,
-   "excessNet": -0.59
+   "tasiRet": -0.08,
+   "excessNet": -1.56
   },
   {
    "symbol": "3080",
@@ -3215,6 +3215,51 @@
    "volTrendAtEntry": 0.66,
    "status": "open",
    "twinNote": "سبقه مدخل مطبق مفتوح بتاريخه",
+   "maePct": 0.0
+  },
+  {
+   "symbol": "4300",
+   "name": "دار الأركان",
+   "sector": "Real Estate",
+   "type": "buy",
+   "entryPrice": 20.2,
+   "entryDate": "2026-12-08",
+   "track": "auto",
+   "category": "buy_wait",
+   "engineClass": "conditional_buy",
+   "scoreAtEntry": 65,
+   "timingAtEntry": "مقبول",
+   "regimeAtEntry": "هابط",
+   "aboveSmaAtEntry": true,
+   "scoreScaleAtEntry": "criteria-v3",
+   "priceBasisAtEntry": "capadj-v1",
+   "trendBasisAtEntry": "tr-local-v1",
+   "viaReversalAtEntry": false,
+   "volTrendAtEntry": 1.23,
+   "status": "open",
+   "twinNote": "سبقه مدخل مطبق مفتوح بتاريخه",
+   "maePct": 0.0
+  },
+  {
+   "symbol": "7203",
+   "name": "علم",
+   "sector": "Technology",
+   "type": "buy",
+   "entryPrice": 655.0,
+   "entryDate": "2026-12-08",
+   "track": "auto",
+   "category": "buy_wait",
+   "engineClass": "conditional_buy",
+   "scoreAtEntry": 66,
+   "timingAtEntry": "مقبول",
+   "regimeAtEntry": "هابط",
+   "aboveSmaAtEntry": false,
+   "scoreScaleAtEntry": "criteria-v3",
+   "priceBasisAtEntry": "capadj-v1",
+   "trendBasisAtEntry": "tr-local-v1",
+   "viaReversalAtEntry": true,
+   "volTrendAtEntry": 0.96,
+   "status": "open",
    "maePct": 0.0
   }
  ]
