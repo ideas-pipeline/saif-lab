@@ -434,8 +434,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -17.87,
    "status": "open",
-   "tasiRet": -7.62,
-   "excessNet": -4.54
+   "tasiRet": -8.42,
+   "excessNet": -3.23
   },
   {
    "symbol": "2050",
@@ -495,8 +495,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -20.17,
    "status": "open",
-   "tasiRet": -7.62,
-   "excessNet": -13.77
+   "tasiRet": -8.42,
+   "excessNet": -12.85
   },
   {
    "symbol": "3080",
@@ -581,8 +581,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -18.51,
    "status": "open",
-   "tasiRet": -7.62,
-   "excessNet": -7.69
+   "tasiRet": -8.42,
+   "excessNet": -7.18
   },
   {
    "symbol": "3010",
@@ -607,8 +607,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -23.94,
    "status": "open",
-   "tasiRet": -7.62,
-   "excessNet": -16.87
+   "tasiRet": -8.42,
+   "excessNet": -16.3
   },
   {
    "symbol": "3005",
@@ -631,10 +631,10 @@
    "peAtEntry": 11.82,
    "peSectorMedianAtEntry": 16.58,
    "tasiAtEntry": 10817.01,
-   "maePct": -33.39,
+   "maePct": -33.54,
    "status": "open",
-   "tasiRet": -7.62,
-   "excessNet": -26.98
+   "tasiRet": -8.42,
+   "excessNet": -26.35
   },
   {
    "symbol": "3030",
@@ -659,8 +659,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -15.65,
    "status": "open",
-   "tasiRet": -7.62,
-   "excessNet": -8.69
+   "tasiRet": -8.42,
+   "excessNet": -8.43
   },
   {
    "symbol": "4323",
@@ -1146,8 +1146,8 @@
    "tasiAtEntry": 10823.6,
    "maePct": -14.56,
    "status": "open",
-   "tasiRet": -7.67,
-   "excessNet": 12.02
+   "tasiRet": -8.47,
+   "excessNet": 13.28
   },
   {
    "symbol": "4260",
@@ -1832,10 +1832,10 @@
    "peAtEntry": 6.73,
    "peSectorMedianAtEntry": 19.64,
    "tasiAtEntry": 11032.91,
-   "maePct": -41.59,
+   "maePct": -42.27,
    "status": "open",
-   "tasiRet": -9.43,
-   "excessNet": -33.13
+   "tasiRet": -10.21,
+   "excessNet": -33.04
   },
   {
    "symbol": "3040",
@@ -1974,8 +1974,8 @@
    "tasiAtEntry": 11007.27,
    "maePct": -18.39,
    "status": "open",
-   "tasiRet": -9.22,
-   "excessNet": 3.76
+   "tasiRet": -10.0,
+   "excessNet": 2.95
   },
   {
    "symbol": "6014",
@@ -2228,10 +2228,10 @@
    "peAtEntry": 7.34,
    "peSectorMedianAtEntry": 11.67,
    "tasiAtEntry": 9952.06,
-   "maePct": -23.97,
+   "maePct": -24.24,
    "status": "open",
-   "tasiRet": 0.41,
-   "excessNet": -24.63
+   "tasiRet": -0.46,
+   "excessNet": -24.32
   },
   {
    "symbol": "1060",
@@ -2396,8 +2396,11 @@
    "trendBasisAtEntry": "tr-local-v1",
    "viaReversalAtEntry": false,
    "volTrendAtEntry": 0.97,
-   "status": "open",
-   "maePct": -4.64
+   "status": "closed",
+   "maePct": -4.64,
+   "closeDate": "2026-12-15",
+   "closePrice": 110.0,
+   "closeReason": "score_below_50"
   },
   {
    "symbol": "2222",
@@ -2464,7 +2467,7 @@
    "viaReversalAtEntry": false,
    "volTrendAtEntry": 1.15,
    "status": "open",
-   "maePct": -0.44,
+   "maePct": -0.98,
    "twinNote": "تخرّج لمطبق بتاريخه"
   },
   {
@@ -2509,7 +2512,8 @@
    "viaReversalAtEntry": false,
    "volTrendAtEntry": 1.22,
    "status": "open",
-   "maePct": -1.42
+   "maePct": -1.42,
+   "twinNote": "تخرّج لمطبق بتاريخه"
   },
   {
    "symbol": "1120",
@@ -2531,7 +2535,7 @@
    "viaReversalAtEntry": false,
    "volTrendAtEntry": 0.96,
    "status": "open",
-   "maePct": -1.8,
+   "maePct": -3.19,
    "twinNote": "تخرّج لمطبق بتاريخه"
   },
   {
@@ -2576,7 +2580,7 @@
    "viaReversalAtEntry": false,
    "volTrendAtEntry": 0.99,
    "status": "open",
-   "maePct": -6.03
+   "maePct": -7.36
   },
   {
    "symbol": "1180",
@@ -2598,7 +2602,7 @@
    "viaReversalAtEntry": false,
    "volTrendAtEntry": 1.01,
    "status": "open",
-   "maePct": -5.94
+   "maePct": -6.41
   },
   {
    "symbol": "1080",
@@ -2754,8 +2758,8 @@
    "tasiAtEntry": 10258.22,
    "maePct": -9.74,
    "status": "open",
-   "tasiRet": -2.59,
-   "excessNet": -6.65
+   "tasiRet": -3.43,
+   "excessNet": -6.21
   },
   {
    "symbol": "6015",
@@ -2800,7 +2804,7 @@
    "viaReversalAtEntry": false,
    "volTrendAtEntry": 1.1,
    "status": "open",
-   "maePct": -2.75
+   "maePct": -4.46
   },
   {
    "symbol": "2150",
@@ -2847,7 +2851,7 @@
    "viaReversalAtEntry": false,
    "volTrendAtEntry": 0.97,
    "status": "open",
-   "maePct": 0.0
+   "maePct": -1.33
   },
   {
    "symbol": "2080",
@@ -2909,8 +2913,8 @@
    "tasiAtEntry": 9923.65,
    "maePct": -2.03,
    "status": "open",
-   "tasiRet": 0.7,
-   "excessNet": -2.9
+   "tasiRet": -0.17,
+   "excessNet": -1.16
   },
   {
    "symbol": "2150",
@@ -3022,8 +3026,8 @@
    "tasiAtEntry": 10121.91,
    "maePct": 0.0,
    "status": "open",
-   "tasiRet": -1.27,
-   "excessNet": 1.31
+   "tasiRet": -2.13,
+   "excessNet": 2.38
   },
   {
    "symbol": "2150",
@@ -3068,7 +3072,7 @@
    "volTrendAtEntry": 1.03,
    "status": "open",
    "twinNote": "سبقه مدخل مطبق مفتوح بتاريخه",
-   "maePct": -2.54
+   "maePct": -5.77
   },
   {
    "symbol": "4260",
@@ -3097,8 +3101,8 @@
    "tasiAtEntry": 10156.42,
    "maePct": -2.62,
    "status": "open",
-   "tasiRet": -1.61,
-   "excessNet": -1.14
+   "tasiRet": -2.46,
+   "excessNet": -0.3
   },
   {
    "symbol": "4142",
@@ -3200,8 +3204,8 @@
    "tasiAtEntry": 10190.03,
    "maePct": -4.61,
    "status": "open",
-   "tasiRet": -1.93,
-   "excessNet": -2.75
+   "tasiRet": -2.78,
+   "excessNet": -1.82
   },
   {
    "symbol": "3080",
@@ -3250,7 +3254,7 @@
    "volTrendAtEntry": 1.23,
    "status": "open",
    "twinNote": "سبقه مدخل مطبق مفتوح بتاريخه",
-   "maePct": -0.74
+   "maePct": -0.84
   },
   {
    "symbol": "7203",
@@ -3294,7 +3298,7 @@
    "viaReversalAtEntry": false,
    "volTrendAtEntry": 0.95,
    "status": "open",
-   "maePct": -3.45,
+   "maePct": -4.8,
    "twinNote": "تخرّج لمطبق بتاريخه"
   },
   {
@@ -3317,7 +3321,7 @@
    "viaReversalAtEntry": false,
    "volTrendAtEntry": 0.92,
    "status": "open",
-   "maePct": -1.37
+   "maePct": -2.75
   },
   {
    "symbol": "3040",
@@ -3339,7 +3343,7 @@
    "viaReversalAtEntry": true,
    "volTrendAtEntry": 0.85,
    "status": "open",
-   "maePct": -0.76
+   "maePct": -1.52
   },
   {
    "symbol": "8280",
@@ -3360,8 +3364,78 @@
    "trendBasisAtEntry": "tr-local-v1",
    "viaReversalAtEntry": false,
    "volTrendAtEntry": 1.17,
+   "status": "closed",
+   "maePct": -6.15,
+   "closeDate": "2026-12-15",
+   "closePrice": 14.5,
+   "closeReason": "sma200w_weekly_break"
+  },
+  {
+   "symbol": "7200",
+   "name": "المعمر لأنظمة المعلومات",
+   "sector": "Technology",
+   "type": "buy",
+   "entryPrice": 282.6,
+   "entryDate": "2026-12-15",
+   "track": "auto",
+   "category": "buy",
+   "engineClass": "buy",
+   "scoreAtEntry": 65,
+   "timingAtEntry": "ممتاز",
+   "regimeAtEntry": "هابط",
+   "aboveSmaAtEntry": true,
+   "scoreScaleAtEntry": "criteria-v3",
+   "priceBasisAtEntry": "capadj-v1",
+   "trendBasisAtEntry": "tr-local-v1",
+   "viaReversalAtEntry": false,
+   "volTrendAtEntry": 0.88,
    "status": "open",
-   "maePct": -2.27
+   "maePct": 0.0
+  },
+  {
+   "symbol": "8200",
+   "name": "إعادة السعودية",
+   "sector": "Financials",
+   "type": "buy",
+   "entryPrice": 25.8,
+   "entryDate": "2026-12-15",
+   "track": "auto",
+   "category": "buy_wait",
+   "engineClass": "conditional_buy",
+   "scoreAtEntry": 65,
+   "timingAtEntry": "مقبول",
+   "regimeAtEntry": "هابط",
+   "aboveSmaAtEntry": true,
+   "scoreScaleAtEntry": "criteria-v3",
+   "priceBasisAtEntry": "capadj-v1",
+   "trendBasisAtEntry": "tr-local-v1",
+   "viaReversalAtEntry": false,
+   "volTrendAtEntry": 1.04,
+   "status": "open",
+   "twinNote": "سبقه مدخل مطبق مفتوح بتاريخه",
+   "maePct": 0.0
+  },
+  {
+   "symbol": "8250",
+   "name": "الخليج للتأمين",
+   "sector": "Financials",
+   "type": "buy",
+   "entryPrice": 29.88,
+   "entryDate": "2026-12-15",
+   "track": "auto",
+   "category": "buy",
+   "engineClass": "buy",
+   "scoreAtEntry": 66,
+   "timingAtEntry": "ممتاز",
+   "regimeAtEntry": "هابط",
+   "aboveSmaAtEntry": true,
+   "scoreScaleAtEntry": "criteria-v3",
+   "priceBasisAtEntry": "capadj-v1",
+   "trendBasisAtEntry": "tr-local-v1",
+   "viaReversalAtEntry": false,
+   "volTrendAtEntry": 0.97,
+   "status": "open",
+   "maePct": 0.0
   }
  ]
 }
