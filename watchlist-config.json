@@ -3534,7 +3534,31 @@
    "peSectorMedianAtEntry": 27.91,
    "tasiAtEntry": 9831.03,
    "maePct": 0.0,
-   "status": "open"
+   "status": "open",
+   "tasiRet": 0.0,
+   "excessNet": 0.0
+  },
+  {
+   "symbol": "4323",
+   "name": "سمو العقارية",
+   "sector": "Real Estate",
+   "type": "buy",
+   "entryPrice": 28.5,
+   "entryDate": "2026-12-17",
+   "track": "auto",
+   "category": "buy_wait",
+   "engineClass": "conditional_buy",
+   "scoreAtEntry": 67,
+   "timingAtEntry": "مقبول",
+   "regimeAtEntry": "هابط",
+   "aboveSmaAtEntry": false,
+   "scoreScaleAtEntry": "criteria-v3",
+   "priceBasisAtEntry": "capadj-v1",
+   "trendBasisAtEntry": "tr-local-v1",
+   "viaReversalAtEntry": true,
+   "volTrendAtEntry": 0.75,
+   "status": "open",
+   "maePct": 0.0
   }
  ]
 }

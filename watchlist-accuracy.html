@@ -462,7 +462,7 @@
    ══════════════════════════════════════════════════════ */
 const CONFIG = {
   entryDate:   "2025-03-13",
-  updatedAt:   "2026-12-17T16:26:00+03:00",  // ختم توليد الصفحة الآلي (خط المختبر)
+  updatedAt:   "2026-12-17T16:53:44+03:00",  // ختم توليد الصفحة الآلي (خط المختبر)
 };
 
 /*
@@ -3280,8 +3280,8 @@ const WATCHLIST = [
     name:          "أسمنت القصيم",
     sector:        "Materials",
     type:          "buy",          // "buy" | "sell"
-    entryPrice:    43.24,      // sahmk-close | يدوي أصلي: 43.24
-    entrySource:   "sahmk-close",         // manual-fallback → شارة ⚠️ على الصفحة (عرضها شأن الواجهة)
+    entryPrice:    43.24,      // cache | يدوي أصلي: 43.24
+    entrySource:   "cache",         // manual-fallback → شارة ⚠️ على الصفحة (عرضها شأن الواجهة)
     divsSince:     0.0,
     tasiRet:       0.83,
     periodDays:    1,
@@ -3333,7 +3333,25 @@ const WATCHLIST = [
     peSectorMedianAtEntry: 27.91,
     priceVsSmaPct: -17.66,
     qualityAtEntry: 25,
+    excessNet: 0.0,
     currentPrice:  60.85,           // ✅ confirmed 2026-12-17
+  },
+  {
+    symbol:        "4323",
+    name:          "سمو العقارية",
+    sector:        "Real Estate",
+    type:          "buy",          // "buy" | "sell"
+    entryPrice:    28.5,      // same-day-close | يدوي أصلي: 28.5
+    entrySource:   "same-day-close",         // manual-fallback → شارة ⚠️ على الصفحة (عرضها شأن الواجهة)
+    divsSince:     0,
+    tasiRet:       0.0,
+    periodDays:    0,
+    regimeAtEntry: "هابط",
+    entryDate:     "2026-12-17",
+    track:         "auto",
+    category:      "buy_wait",
+    maePct: 0.0,
+    currentPrice:  28.5,           // ✅ confirmed 2026-12-17
   },
 ];
 
