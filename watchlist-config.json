@@ -434,8 +434,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -17.87,
    "status": "open",
-   "tasiRet": -9.12,
-   "excessNet": -2.56
+   "tasiRet": -7.94,
+   "excessNet": -3.13
   },
   {
    "symbol": "2050",
@@ -495,8 +495,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -22.3,
    "status": "open",
-   "tasiRet": -9.12,
-   "excessNet": -14.44
+   "tasiRet": -7.94,
+   "excessNet": -12.94
   },
   {
    "symbol": "3080",
@@ -581,8 +581,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -18.51,
    "status": "open",
-   "tasiRet": -9.12,
-   "excessNet": -8.98
+   "tasiRet": -7.94,
+   "excessNet": -8.25
   },
   {
    "symbol": "3010",
@@ -607,8 +607,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -25.74,
    "status": "open",
-   "tasiRet": -9.12,
-   "excessNet": -17.11
+   "tasiRet": -7.94,
+   "excessNet": -17.09
   },
   {
    "symbol": "3005",
@@ -633,8 +633,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -35.81,
    "status": "open",
-   "tasiRet": -9.12,
-   "excessNet": -27.94
+   "tasiRet": -7.94,
+   "excessNet": -27.66
   },
   {
    "symbol": "3030",
@@ -659,8 +659,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -18.06,
    "status": "open",
-   "tasiRet": -9.12,
-   "excessNet": -10.19
+   "tasiRet": -7.94,
+   "excessNet": -9.3
   },
   {
    "symbol": "4323",
@@ -1839,8 +1839,8 @@
    "tasiAtEntry": 11032.91,
    "maePct": -43.91,
    "status": "open",
-   "tasiRet": -10.89,
-   "excessNet": -34.01
+   "tasiRet": -9.74,
+   "excessNet": -33.65
   },
   {
    "symbol": "3040",
@@ -1979,8 +1979,8 @@
    "tasiAtEntry": 11007.27,
    "maePct": -18.39,
    "status": "open",
-   "tasiRet": -10.69,
-   "excessNet": 2.36
+   "tasiRet": -9.53,
+   "excessNet": 2.24
   },
   {
    "symbol": "6014",
@@ -2235,8 +2235,8 @@
    "tasiAtEntry": 9952.06,
    "maePct": -24.24,
    "status": "open",
-   "tasiRet": -1.22,
-   "excessNet": -23.51
+   "tasiRet": 0.06,
+   "excessNet": -23.13
   },
   {
    "symbol": "1060",
@@ -2769,8 +2769,8 @@
    "tasiAtEntry": 10258.22,
    "maePct": -9.74,
    "status": "open",
-   "tasiRet": -4.16,
-   "excessNet": -5.56
+   "tasiRet": -2.93,
+   "excessNet": -5.91
   },
   {
    "symbol": "6015",
@@ -2924,8 +2924,8 @@
    "tasiAtEntry": 9923.65,
    "maePct": -2.56,
    "status": "open",
-   "tasiRet": -0.93,
-   "excessNet": 1.08
+   "tasiRet": 0.34,
+   "excessNet": 1.1
   },
   {
    "symbol": "2150",
@@ -3037,8 +3037,8 @@
    "tasiAtEntry": 10121.91,
    "maePct": -2.57,
    "status": "open",
-   "tasiRet": -2.87,
-   "excessNet": 1.2
+   "tasiRet": -1.62,
+   "excessNet": 1.6
   },
   {
    "symbol": "2150",
@@ -3112,8 +3112,8 @@
    "tasiAtEntry": 10156.42,
    "maePct": -9.36,
    "status": "open",
-   "tasiRet": -3.2,
-   "excessNet": -6.31
+   "tasiRet": -1.96,
+   "excessNet": -2.27
   },
   {
    "symbol": "4142",
@@ -3215,8 +3215,8 @@
    "tasiAtEntry": 10190.03,
    "maePct": -5.04,
    "status": "open",
-   "tasiRet": -3.52,
-   "excessNet": -0.38
+   "tasiRet": -2.28,
+   "excessNet": 0.01
   },
   {
    "symbol": "3080",
@@ -3534,9 +3534,12 @@
    "peSectorMedianAtEntry": 27.91,
    "tasiAtEntry": 9831.03,
    "maePct": 0.0,
-   "status": "open",
-   "tasiRet": 0.0,
-   "excessNet": 0.0
+   "status": "closed",
+   "tasiRet": 1.29,
+   "excessNet": 2.21,
+   "closeDate": "2026-12-20",
+   "closePrice": 63.0,
+   "closeReason": "cheapness_exited"
   },
   {
    "symbol": "4323",
@@ -3558,7 +3561,79 @@
    "viaReversalAtEntry": true,
    "volTrendAtEntry": 0.75,
    "status": "open",
+   "maePct": -0.07
+  },
+  {
+   "symbol": "1060",
+   "name": "البنك الأول",
+   "sector": "Financials",
+   "type": "buy",
+   "entryPrice": 31.82,
+   "entryDate": "2026-12-20",
+   "track": "auto",
+   "category": "buy_wait",
+   "engineClass": "hold",
+   "scoreAtEntry": 65,
+   "timingAtEntry": "انتظر",
+   "regimeAtEntry": "هابط",
+   "aboveSmaAtEntry": true,
+   "scoreScaleAtEntry": "criteria-v3",
+   "priceBasisAtEntry": "capadj-v1",
+   "trendBasisAtEntry": "tr-local-v1",
+   "viaReversalAtEntry": false,
+   "volTrendAtEntry": 0.88,
+   "status": "open",
    "maePct": 0.0
+  },
+  {
+   "symbol": "4005",
+   "name": "الرعاية الطبية",
+   "sector": "Healthcare",
+   "type": "buy",
+   "entryPrice": 118.5,
+   "entryDate": "2026-12-20",
+   "track": "auto",
+   "category": "buy_wait",
+   "engineClass": "conditional_buy",
+   "scoreAtEntry": 65,
+   "timingAtEntry": "مقبول",
+   "regimeAtEntry": "هابط",
+   "aboveSmaAtEntry": false,
+   "scoreScaleAtEntry": "criteria-v3",
+   "priceBasisAtEntry": "capadj-v1",
+   "trendBasisAtEntry": "tr-local-v1",
+   "viaReversalAtEntry": true,
+   "volTrendAtEntry": 0.63,
+   "status": "open",
+   "maePct": 0.0
+  },
+  {
+   "symbol": "4321",
+   "name": "سينومي سنترز",
+   "sector": "Real Estate",
+   "type": "buy",
+   "entryPrice": 12.07,
+   "entryDate": "2026-12-20",
+   "track": "auto",
+   "sampleType": "value-shadow",
+   "category": "value-shadow",
+   "engineClass": "filtered",
+   "scoreAtEntry": 0,
+   "qualityAtEntry": 18,
+   "timingAtEntry": "انتظر",
+   "regimeAtEntry": "هابط",
+   "scoreScaleAtEntry": "criteria-v3",
+   "priceBasisAtEntry": "capadj-v1",
+   "trendBasisAtEntry": "tr-local-v1",
+   "aboveSmaAtEntry": false,
+   "viaReversalAtEntry": false,
+   "volTrendAtEntry": 0.93,
+   "priceVsSmaPct": -29.62,
+   "peAtEntry": 5.36,
+   "peSectorMedianAtEntry": 16.84,
+   "tasiAtEntry": 9957.83,
+   "maePct": 0.0,
+   "status": "open"
   }
  ]
 }
