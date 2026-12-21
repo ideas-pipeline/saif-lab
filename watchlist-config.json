@@ -434,8 +434,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -17.87,
    "status": "open",
-   "tasiRet": -7.94,
-   "excessNet": -3.13
+   "tasiRet": -8.57,
+   "excessNet": -2.51
   },
   {
    "symbol": "2050",
@@ -495,8 +495,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -22.3,
    "status": "open",
-   "tasiRet": -7.94,
-   "excessNet": -12.94
+   "tasiRet": -8.57,
+   "excessNet": -13.63
   },
   {
    "symbol": "3080",
@@ -581,8 +581,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -18.51,
    "status": "open",
-   "tasiRet": -7.94,
-   "excessNet": -8.25
+   "tasiRet": -8.57,
+   "excessNet": -7.08
   },
   {
    "symbol": "3010",
@@ -607,8 +607,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -25.74,
    "status": "open",
-   "tasiRet": -7.94,
-   "excessNet": -17.09
+   "tasiRet": -8.57,
+   "excessNet": -17.56
   },
   {
    "symbol": "3005",
@@ -633,8 +633,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -35.81,
    "status": "open",
-   "tasiRet": -7.94,
-   "excessNet": -27.66
+   "tasiRet": -8.57,
+   "excessNet": -27.04
   },
   {
    "symbol": "3030",
@@ -659,8 +659,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -18.06,
    "status": "open",
-   "tasiRet": -7.94,
-   "excessNet": -9.3
+   "tasiRet": -8.57,
+   "excessNet": -9.89
   },
   {
    "symbol": "4323",
@@ -1839,8 +1839,8 @@
    "tasiAtEntry": 11032.91,
    "maePct": -43.91,
    "status": "open",
-   "tasiRet": -9.74,
-   "excessNet": -33.65
+   "tasiRet": -10.36,
+   "excessNet": -33.45
   },
   {
    "symbol": "3040",
@@ -1979,8 +1979,8 @@
    "tasiAtEntry": 11007.27,
    "maePct": -18.39,
    "status": "open",
-   "tasiRet": -9.53,
-   "excessNet": 2.24
+   "tasiRet": -10.15,
+   "excessNet": 1.86
   },
   {
    "symbol": "6014",
@@ -2235,8 +2235,8 @@
    "tasiAtEntry": 9952.06,
    "maePct": -24.24,
    "status": "open",
-   "tasiRet": 0.06,
-   "excessNet": -23.13
+   "tasiRet": -0.62,
+   "excessNet": -23.32
   },
   {
    "symbol": "1060",
@@ -2613,7 +2613,7 @@
    "viaReversalAtEntry": false,
    "volTrendAtEntry": 1.01,
    "status": "open",
-   "maePct": -7.24
+   "maePct": -7.45
   },
   {
    "symbol": "1080",
@@ -2769,8 +2769,8 @@
    "tasiAtEntry": 10258.22,
    "maePct": -9.74,
    "status": "open",
-   "tasiRet": -2.93,
-   "excessNet": -5.91
+   "tasiRet": -3.59,
+   "excessNet": -5.78
   },
   {
    "symbol": "6015",
@@ -2924,8 +2924,8 @@
    "tasiAtEntry": 9923.65,
    "maePct": -2.56,
    "status": "open",
-   "tasiRet": 0.34,
-   "excessNet": 1.1
+   "tasiRet": -0.34,
+   "excessNet": 0.28
   },
   {
    "symbol": "2150",
@@ -3006,9 +3006,12 @@
    "trendBasisAtEntry": "tr-local-v1",
    "viaReversalAtEntry": true,
    "volTrendAtEntry": 0.76,
-   "status": "open",
+   "status": "closed",
    "maePct": 0.0,
-   "twinNote": "تخرّج لمطبق بتاريخه"
+   "twinNote": "تخرّج لمطبق بتاريخه",
+   "closeDate": "2026-12-21",
+   "closePrice": 35.66,
+   "closeReason": "score_below_50"
   },
   {
    "symbol": "3092",
@@ -3037,8 +3040,8 @@
    "tasiAtEntry": 10121.91,
    "maePct": -2.57,
    "status": "open",
-   "tasiRet": -1.62,
-   "excessNet": 1.6
+   "tasiRet": -2.29,
+   "excessNet": 1.98
   },
   {
    "symbol": "2150",
@@ -3059,8 +3062,11 @@
    "trendBasisAtEntry": "tr-local-v1",
    "viaReversalAtEntry": true,
    "volTrendAtEntry": 0.71,
-   "status": "open",
-   "maePct": 0.0
+   "status": "closed",
+   "maePct": 0.0,
+   "closeDate": "2026-12-21",
+   "closePrice": 35.66,
+   "closeReason": "score_below_50"
   },
   {
    "symbol": "8010",
@@ -3112,8 +3118,8 @@
    "tasiAtEntry": 10156.42,
    "maePct": -9.36,
    "status": "open",
-   "tasiRet": -1.96,
-   "excessNet": -2.27
+   "tasiRet": -2.62,
+   "excessNet": -2.36
   },
   {
    "symbol": "4142",
@@ -3215,8 +3221,8 @@
    "tasiAtEntry": 10190.03,
    "maePct": -5.04,
    "status": "open",
-   "tasiRet": -2.28,
-   "excessNet": 0.01
+   "tasiRet": -2.94,
+   "excessNet": -1.14
   },
   {
    "symbol": "3080",
@@ -3583,7 +3589,7 @@
    "viaReversalAtEntry": false,
    "volTrendAtEntry": 0.88,
    "status": "open",
-   "maePct": 0.0
+   "maePct": -0.94
   },
   {
    "symbol": "4005",
@@ -3604,8 +3610,11 @@
    "trendBasisAtEntry": "tr-local-v1",
    "viaReversalAtEntry": true,
    "volTrendAtEntry": 0.63,
-   "status": "open",
-   "maePct": 0.0
+   "status": "closed",
+   "maePct": 0.0,
+   "closeDate": "2026-12-21",
+   "closePrice": 116.4,
+   "closeReason": "score_below_50"
   },
   {
    "symbol": "4321",
@@ -3633,7 +3642,9 @@
    "peSectorMedianAtEntry": 16.84,
    "tasiAtEntry": 9957.83,
    "maePct": 0.0,
-   "status": "open"
+   "status": "open",
+   "tasiRet": -0.68,
+   "excessNet": 2.83
   }
  ]
 }
