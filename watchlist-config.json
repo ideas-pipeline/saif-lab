@@ -434,8 +434,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -17.87,
    "status": "open",
-   "tasiRet": -9.04,
-   "excessNet": -1.77
+   "tasiRet": -9.13,
+   "excessNet": -1.75
   },
   {
    "symbol": "2050",
@@ -493,10 +493,10 @@
    "peAtEntry": 9.61,
    "peSectorMedianAtEntry": 16.58,
    "tasiAtEntry": 10817.01,
-   "maePct": -22.3,
+   "maePct": -22.52,
    "status": "open",
-   "tasiRet": -9.04,
-   "excessNet": -14.09
+   "tasiRet": -9.13,
+   "excessNet": -14.71
   },
   {
    "symbol": "3080",
@@ -581,8 +581,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -18.51,
    "status": "open",
-   "tasiRet": -9.04,
-   "excessNet": -6.35
+   "tasiRet": -9.13,
+   "excessNet": -6.55
   },
   {
    "symbol": "3010",
@@ -607,8 +607,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -25.88,
    "status": "open",
-   "tasiRet": -9.04,
-   "excessNet": -18.14
+   "tasiRet": -9.13,
+   "excessNet": -17.3
   },
   {
    "symbol": "3005",
@@ -631,10 +631,10 @@
    "peAtEntry": 11.82,
    "peSectorMedianAtEntry": 16.58,
    "tasiAtEntry": 10817.01,
-   "maePct": -35.81,
+   "maePct": -36.43,
    "status": "open",
-   "tasiRet": -9.04,
-   "excessNet": -27.76
+   "tasiRet": -9.13,
+   "excessNet": -28.62
   },
   {
    "symbol": "3030",
@@ -657,10 +657,10 @@
    "peAtEntry": 12.18,
    "peSectorMedianAtEntry": 16.58,
    "tasiAtEntry": 10817.01,
-   "maePct": -18.06,
+   "maePct": -18.13,
    "status": "open",
-   "tasiRet": -9.04,
-   "excessNet": -10.28
+   "tasiRet": -9.13,
+   "excessNet": -10.31
   },
   {
    "symbol": "4323",
@@ -1839,8 +1839,8 @@
    "tasiAtEntry": 11032.91,
    "maePct": -44.77,
    "status": "open",
-   "tasiRet": -10.82,
-   "excessNet": -34.57
+   "tasiRet": -10.9,
+   "excessNet": -34.7
   },
   {
    "symbol": "3040",
@@ -1979,8 +1979,8 @@
    "tasiAtEntry": 11007.27,
    "maePct": -18.39,
    "status": "open",
-   "tasiRet": -10.62,
-   "excessNet": 1.45
+   "tasiRet": -10.7,
+   "excessNet": 1.58
   },
   {
    "symbol": "6014",
@@ -2233,10 +2233,10 @@
    "peAtEntry": 7.34,
    "peSectorMedianAtEntry": 11.67,
    "tasiAtEntry": 9952.06,
-   "maePct": -24.97,
+   "maePct": -25.17,
    "status": "open",
-   "tasiRet": -1.14,
-   "excessNet": -24.44
+   "tasiRet": -1.23,
+   "excessNet": -24.57
   },
   {
    "symbol": "1060",
@@ -2475,7 +2475,7 @@
    "viaReversalAtEntry": false,
    "volTrendAtEntry": 1.15,
    "status": "open",
-   "maePct": -7.38,
+   "maePct": -7.65,
    "twinNote": "تخرّج لمطبق بتاريخه"
   },
   {
@@ -2769,8 +2769,8 @@
    "tasiAtEntry": 10258.22,
    "maePct": -15.26,
    "status": "open",
-   "tasiRet": -4.09,
-   "excessNet": -11.53
+   "tasiRet": -4.18,
+   "excessNet": -10.87
   },
   {
    "symbol": "6015",
@@ -2815,7 +2815,7 @@
    "viaReversalAtEntry": false,
    "volTrendAtEntry": 1.1,
    "status": "open",
-   "maePct": -10.64
+   "maePct": -10.9
   },
   {
    "symbol": "2150",
@@ -2924,8 +2924,8 @@
    "tasiAtEntry": 9923.65,
    "maePct": -2.56,
    "status": "open",
-   "tasiRet": -0.86,
-   "excessNet": -1.87
+   "tasiRet": -0.95,
+   "excessNet": -1.35
   },
   {
    "symbol": "2150",
@@ -3038,10 +3038,10 @@
    "peAtEntry": 10.98,
    "peSectorMedianAtEntry": 17.18,
    "tasiAtEntry": 10121.91,
-   "maePct": -2.68,
+   "maePct": -3.07,
    "status": "open",
-   "tasiRet": -2.8,
-   "excessNet": -0.11
+   "tasiRet": -2.89,
+   "excessNet": -0.42
   },
   {
    "symbol": "2150",
@@ -3118,8 +3118,8 @@
    "tasiAtEntry": 10156.42,
    "maePct": -9.36,
    "status": "open",
-   "tasiRet": -3.13,
-   "excessNet": -1.95
+   "tasiRet": -3.22,
+   "excessNet": -1.2
   },
   {
    "symbol": "4142",
@@ -3219,10 +3219,10 @@
    "peAtEntry": 10.22,
    "peSectorMedianAtEntry": 13.21,
    "tasiAtEntry": 10190.03,
-   "maePct": -5.04,
+   "maePct": -5.46,
    "status": "open",
-   "tasiRet": -3.45,
-   "excessNet": -1.28
+   "tasiRet": -3.54,
+   "excessNet": -2.1
   },
   {
    "symbol": "3080",
@@ -3644,10 +3644,10 @@
    "peAtEntry": 5.36,
    "peSectorMedianAtEntry": 16.84,
    "tasiAtEntry": 9957.83,
-   "maePct": -0.5,
+   "maePct": -1.33,
    "status": "open",
-   "tasiRet": -1.2,
-   "excessNet": 0.67
+   "tasiRet": -1.29,
+   "excessNet": -0.08
   }
  ]
 }
