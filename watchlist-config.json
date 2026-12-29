@@ -245,7 +245,7 @@
    "aboveSmaAtEntry": true,
    "scoreScaleAtEntry": "criteria-v3",
    "status": "open",
-   "maePct": -12.57
+   "maePct": -12.97
   },
   {
    "symbol": "4280",
@@ -434,8 +434,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -17.87,
    "status": "open",
-   "tasiRet": -9.87,
-   "excessNet": -1.79
+   "tasiRet": -9.88,
+   "excessNet": -1.16
   },
   {
    "symbol": "2050",
@@ -495,8 +495,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -23.96,
    "status": "open",
-   "tasiRet": -9.87,
-   "excessNet": -14.52
+   "tasiRet": -9.88,
+   "excessNet": -15.39
   },
   {
    "symbol": "3080",
@@ -581,8 +581,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -18.51,
    "status": "open",
-   "tasiRet": -9.87,
-   "excessNet": -6.95
+   "tasiRet": -9.88,
+   "excessNet": -6.4
   },
   {
    "symbol": "3010",
@@ -607,8 +607,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -25.88,
    "status": "open",
-   "tasiRet": -9.87,
-   "excessNet": -16.77
+   "tasiRet": -9.88,
+   "excessNet": -17.13
   },
   {
    "symbol": "3005",
@@ -631,10 +631,10 @@
    "peAtEntry": 11.82,
    "peSectorMedianAtEntry": 16.58,
    "tasiAtEntry": 10817.01,
-   "maePct": -36.67,
+   "maePct": -37.45,
    "status": "open",
-   "tasiRet": -9.87,
-   "excessNet": -28.15
+   "tasiRet": -9.88,
+   "excessNet": -28.93
   },
   {
    "symbol": "3030",
@@ -657,10 +657,10 @@
    "peAtEntry": 12.18,
    "peSectorMedianAtEntry": 16.58,
    "tasiAtEntry": 10817.01,
-   "maePct": -18.37,
+   "maePct": -19.33,
    "status": "open",
-   "tasiRet": -9.87,
-   "excessNet": -9.85
+   "tasiRet": -9.88,
+   "excessNet": -10.81
   },
   {
    "symbol": "4323",
@@ -1392,7 +1392,7 @@
    "volTrendAtEntry": 0.76,
    "status": "open",
    "twinNote": "سبقه مدخل مطبق مفتوح بتاريخه",
-   "maePct": -9.83
+   "maePct": -10.25
   },
   {
    "symbol": "4291",
@@ -1840,7 +1840,7 @@
    "maePct": -49.2,
    "status": "open",
    "tasiRet": -11.64,
-   "excessNet": -38.67
+   "excessNet": -38.63
   },
   {
    "symbol": "3040",
@@ -1979,8 +1979,8 @@
    "tasiAtEntry": 11007.27,
    "maePct": -18.39,
    "status": "open",
-   "tasiRet": -11.43,
-   "excessNet": 1.42
+   "tasiRet": -11.44,
+   "excessNet": 2.47
   },
   {
    "symbol": "6014",
@@ -2235,8 +2235,8 @@
    "tasiAtEntry": 9952.06,
    "maePct": -28.03,
    "status": "open",
-   "tasiRet": -2.04,
-   "excessNet": -26.66
+   "tasiRet": -2.05,
+   "excessNet": -26.14
   },
   {
    "symbol": "1060",
@@ -2546,7 +2546,7 @@
    "viaReversalAtEntry": false,
    "volTrendAtEntry": 0.96,
    "status": "open",
-   "maePct": -4.5,
+   "maePct": -5.16,
    "twinNote": "تخرّج لمطبق بتاريخه"
   },
   {
@@ -2594,7 +2594,7 @@
    "viaReversalAtEntry": false,
    "volTrendAtEntry": 0.99,
    "status": "open",
-   "maePct": -8.61
+   "maePct": -9.24
   },
   {
    "symbol": "1180",
@@ -2772,8 +2772,8 @@
    "tasiAtEntry": 10258.22,
    "maePct": -15.26,
    "status": "open",
-   "tasiRet": -4.96,
-   "excessNet": -5.19
+   "tasiRet": -4.97,
+   "excessNet": -8.83
   },
   {
    "symbol": "6015",
@@ -2930,8 +2930,8 @@
    "tasiAtEntry": 9923.65,
    "maePct": -6.08,
    "status": "open",
-   "tasiRet": -1.76,
-   "excessNet": -4.63
+   "tasiRet": -1.77,
+   "excessNet": -3.04
   },
   {
    "symbol": "2150",
@@ -3044,10 +3044,10 @@
    "peAtEntry": 10.98,
    "peSectorMedianAtEntry": 17.18,
    "tasiAtEntry": 10121.91,
-   "maePct": -4.3,
+   "maePct": -4.75,
    "status": "open",
-   "tasiRet": -3.68,
-   "excessNet": -0.89
+   "tasiRet": -3.69,
+   "excessNet": -1.34
   },
   {
    "symbol": "2150",
@@ -3124,8 +3124,8 @@
    "tasiAtEntry": 10156.42,
    "maePct": -9.36,
    "status": "open",
-   "tasiRet": -4.01,
-   "excessNet": -0.74
+   "tasiRet": -4.02,
+   "excessNet": -0.07
   },
   {
    "symbol": "4142",
@@ -3227,7 +3227,7 @@
    "tasiAtEntry": 10190.03,
    "maePct": -6.56,
    "status": "open",
-   "tasiRet": -4.33,
+   "tasiRet": -4.34,
    "excessNet": -2.44
   },
   {
@@ -3652,8 +3652,8 @@
    "tasiAtEntry": 9957.83,
    "maePct": -1.33,
    "status": "open",
-   "tasiRet": -2.1,
-   "excessNet": 3.26
+   "tasiRet": -2.11,
+   "excessNet": 4.26
   },
   {
    "symbol": "7200",
