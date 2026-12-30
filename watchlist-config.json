@@ -245,7 +245,7 @@
    "aboveSmaAtEntry": true,
    "scoreScaleAtEntry": "criteria-v3",
    "status": "open",
-   "maePct": -12.97
+   "maePct": -13.68
   },
   {
    "symbol": "4280",
@@ -434,8 +434,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -17.87,
    "status": "open",
-   "tasiRet": -9.88,
-   "excessNet": -1.16
+   "tasiRet": -9.72,
+   "excessNet": -0.41
   },
   {
    "symbol": "2050",
@@ -493,10 +493,10 @@
    "peAtEntry": 9.61,
    "peSectorMedianAtEntry": 16.58,
    "tasiAtEntry": 10817.01,
-   "maePct": -23.96,
+   "maePct": -24.52,
    "status": "open",
-   "tasiRet": -9.88,
-   "excessNet": -15.39
+   "tasiRet": -9.72,
+   "excessNet": -16.17
   },
   {
    "symbol": "3080",
@@ -581,8 +581,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -18.51,
    "status": "open",
-   "tasiRet": -9.88,
-   "excessNet": -6.4
+   "tasiRet": -9.72,
+   "excessNet": -6.84
   },
   {
    "symbol": "3010",
@@ -607,8 +607,8 @@
    "tasiAtEntry": 10817.01,
    "maePct": -25.88,
    "status": "open",
-   "tasiRet": -9.88,
-   "excessNet": -17.13
+   "tasiRet": -9.72,
+   "excessNet": -17.39
   },
   {
    "symbol": "3005",
@@ -631,10 +631,10 @@
    "peAtEntry": 11.82,
    "peSectorMedianAtEntry": 16.58,
    "tasiAtEntry": 10817.01,
-   "maePct": -37.45,
+   "maePct": -38.62,
    "status": "open",
-   "tasiRet": -9.88,
-   "excessNet": -28.93
+   "tasiRet": -9.72,
+   "excessNet": -30.27
   },
   {
    "symbol": "3030",
@@ -657,10 +657,10 @@
    "peAtEntry": 12.18,
    "peSectorMedianAtEntry": 16.58,
    "tasiAtEntry": 10817.01,
-   "maePct": -19.33,
+   "maePct": -19.89,
    "status": "open",
-   "tasiRet": -9.88,
-   "excessNet": -10.81
+   "tasiRet": -9.72,
+   "excessNet": -11.54
   },
   {
    "symbol": "4323",
@@ -1392,7 +1392,7 @@
    "volTrendAtEntry": 0.76,
    "status": "open",
    "twinNote": "سبقه مدخل مطبق مفتوح بتاريخه",
-   "maePct": -10.25
+   "maePct": -10.97
   },
   {
    "symbol": "4291",
@@ -1837,10 +1837,10 @@
    "peAtEntry": 6.73,
    "peSectorMedianAtEntry": 19.64,
    "tasiAtEntry": 11032.91,
-   "maePct": -49.2,
+   "maePct": -49.55,
    "status": "open",
-   "tasiRet": -11.64,
-   "excessNet": -38.63
+   "tasiRet": -11.49,
+   "excessNet": -39.18
   },
   {
    "symbol": "3040",
@@ -1979,8 +1979,8 @@
    "tasiAtEntry": 11007.27,
    "maePct": -18.39,
    "status": "open",
-   "tasiRet": -11.44,
-   "excessNet": 2.47
+   "tasiRet": -11.28,
+   "excessNet": 2.44
   },
   {
    "symbol": "6014",
@@ -2235,8 +2235,8 @@
    "tasiAtEntry": 9952.06,
    "maePct": -28.03,
    "status": "open",
-   "tasiRet": -2.05,
-   "excessNet": -26.14
+   "tasiRet": -1.87,
+   "excessNet": -25.36
   },
   {
    "symbol": "1060",
@@ -2772,8 +2772,8 @@
    "tasiAtEntry": 10258.22,
    "maePct": -15.26,
    "status": "open",
-   "tasiRet": -4.97,
-   "excessNet": -8.83
+   "tasiRet": -4.8,
+   "excessNet": -9.01
   },
   {
    "symbol": "6015",
@@ -2928,10 +2928,10 @@
    "peAtEntry": 8.56,
    "peSectorMedianAtEntry": 16.18,
    "tasiAtEntry": 9923.65,
-   "maePct": -6.08,
+   "maePct": -6.96,
    "status": "open",
-   "tasiRet": -1.77,
-   "excessNet": -3.04
+   "tasiRet": -1.59,
+   "excessNet": -5.69
   },
   {
    "symbol": "2150",
@@ -3046,8 +3046,8 @@
    "tasiAtEntry": 10121.91,
    "maePct": -4.75,
    "status": "open",
-   "tasiRet": -3.69,
-   "excessNet": -1.34
+   "tasiRet": -3.52,
+   "excessNet": -1.46
   },
   {
    "symbol": "2150",
@@ -3124,8 +3124,8 @@
    "tasiAtEntry": 10156.42,
    "maePct": -9.36,
    "status": "open",
-   "tasiRet": -4.02,
-   "excessNet": -0.07
+   "tasiRet": -3.85,
+   "excessNet": -1.3
   },
   {
    "symbol": "4142",
@@ -3225,10 +3225,10 @@
    "peAtEntry": 10.22,
    "peSectorMedianAtEntry": 13.21,
    "tasiAtEntry": 10190.03,
-   "maePct": -6.56,
+   "maePct": -7.55,
    "status": "open",
-   "tasiRet": -4.34,
-   "excessNet": -2.44
+   "tasiRet": -4.17,
+   "excessNet": -3.62
   },
   {
    "symbol": "3080",
@@ -3652,8 +3652,8 @@
    "tasiAtEntry": 9957.83,
    "maePct": -1.33,
    "status": "open",
-   "tasiRet": -2.11,
-   "excessNet": 4.26
+   "tasiRet": -1.93,
+   "excessNet": 3.0
   },
   {
    "symbol": "7200",
